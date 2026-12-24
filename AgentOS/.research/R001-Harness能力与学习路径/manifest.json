@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "owner": "dc-learn-management",
+  "task_id": "R001",
+  "topic": "Harness能力与学习路径",
+  "status": "completed",
+  "research_version": 2,
+  "parameters": {
+    "objective": "从独立设计、实现和验证 Python Harness 反查基础课程依赖",
+    "scope": "模型、工具、上下文、记忆、执行恢复、扩展、协作和评估，不设项目专项",
+    "depth": "R4",
+    "constraints": [
+      "静态核查，Java 后端起点"
+    ]
+  },
+  "target": {
+    "version": "跨项目规划，资料版本见来源索引"
+  },
+  "progress": {
+    "phase": "completed",
+    "remaining": []
+  },
+  "validation": {
+    "status": "passed",
+    "critical_gaps": [],
+    "checked_at": "2026-12-24T01:50:16+08:00"
+  },
+  "created_at": "2026-12-24T01:39:59+08:00",
+  "updated_at": "2026-12-24T01:50:16+08:00"
+}
