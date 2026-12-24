@@ -4,9 +4,9 @@
   "task_id": "R001",
   "topic": "通用Harness的能力与实践依赖",
   "status": "completed",
-  "research_version": 1,
+  "research_version": 2,
   "created_at": "2026-12-24T17:24:52+08:00",
-  "updated_at": "2026-12-24T17:26:05+08:00",
+  "updated_at": "2026-12-24T17:37:32+08:00",
   "parameters": {
     "objective": "反推通用 Harness 的实践依赖与验收条件",
     "scope": "本地 Python CLI，编程、研究、个人助手",
@@ -16,7 +16,7 @@
     ]
   },
   "target": {
-    "version": "首次课程规划，尚无工程版本"
+    "version": "本地 Python CLI 课程补研，基于 041bf64 R001 v1"
   },
   "progress": {
     "phase": "completed",
@@ -25,6 +25,6 @@
   "validation": {
     "status": "passed",
     "critical_gaps": [],
-    "checked_at": "2026-12-24T17:26:05+08:00"
+    "checked_at": "2026-12-24T17:37:32+08:00"
   }
 }
