@@ -1,0 +1,32 @@
+{
+  "owner": "dc-learn-teacher",
+  "task_id": "R008",
+  "research_version": 1,
+  "created_at": "2026-12-28T02:08:01+08:00",
+  "updated_at": "2026-12-28T02:09:19+08:00",
+  "schema_version": "1.0",
+  "topic": "函数执行与逐项结果回传",
+  "status": "completed",
+  "parameters": {
+    "objective": "实现一次函数执行和逐项回传",
+    "scope": "Responses 函数注册、校验、调用、配对与第二次请求",
+    "depth": "R4",
+    "constraints": [
+      "固定数据",
+      "不自动循环"
+    ]
+  },
+  "target": {
+    "openai": "1.107.1",
+    "python": "3.12"
+  },
+  "progress": {
+    "phase": "completed",
+    "remaining": []
+  },
+  "validation": {
+    "status": "passed",
+    "critical_gaps": [],
+    "checked_at": "2026-12-28T02:09:19+08:00"
+  }
+}
