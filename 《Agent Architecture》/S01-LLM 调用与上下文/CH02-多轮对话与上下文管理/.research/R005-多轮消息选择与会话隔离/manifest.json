@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "owner": "dc-learn-teacher",
+  "task_id": "R005",
+  "topic": "多轮消息选择与会话隔离",
+  "research_version": 1,
+  "status": "completed",
+  "parameters": {
+    "objective": "支撑 CH02 实现独立会话与请求诊断",
+    "scope": "Responses 文本消息、状态引用与窗口选择",
+    "depth": "R4",
+    "constraints": [
+      "离线模拟"
+    ]
+  },
+  "target": {
+    "openai": "1.107.1"
+  },
+  "progress": {
+    "phase": "completed",
+    "remaining": []
+  },
+  "validation": {
+    "status": "passed",
+    "critical_gaps": [],
+    "checked_at": "2026-12-27T16:58:39+08:00"
+  },
+  "created_at": "2026-12-27T16:57:53+08:00",
+  "updated_at": "2026-12-27T16:58:39+08:00"
+}
