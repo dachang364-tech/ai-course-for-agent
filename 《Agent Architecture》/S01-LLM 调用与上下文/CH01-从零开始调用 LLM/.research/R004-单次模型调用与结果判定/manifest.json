@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "task_id": "R004",
+  "owner": "dc-learn-teacher",
+  "research_version": 1,
+  "topic": "单次模型调用与结果判定",
+  "parameters": {
+    "objective": "支撑 CH01 独立封装并判定一次调用",
+    "scope": "Python Responses API、用量、流事件与异常",
+    "depth": "R4",
+    "constraints": [
+      "不调用付费服务"
+    ]
+  },
+  "target": {
+    "openai": "1.107.1"
+  },
+  "status": "completed",
+  "progress": {
+    "phase": "completed",
+    "remaining": []
+  },
+  "validation": {
+    "status": "passed",
+    "critical_gaps": [],
+    "checked_at": "2026-12-27T16:03:55+08:00"
+  },
+  "created_at": "2026-12-27T16:02:48+08:00",
+  "updated_at": "2026-12-27T16:03:55+08:00"
+}
