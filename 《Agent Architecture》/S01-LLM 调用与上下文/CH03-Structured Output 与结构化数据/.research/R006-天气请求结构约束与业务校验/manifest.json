@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "owner": "dc-learn-teacher",
+  "task_id": "R006",
+  "topic": "天气请求结构约束与业务校验",
+  "research_version": 1,
+  "status": "completed",
+  "parameters": {
+    "objective": "支撑 CH03 设计并校验天气请求",
+    "scope": "Responses 结构化回复、解析与业务判断",
+    "depth": "R4",
+    "constraints": [
+      "离线验证"
+    ]
+  },
+  "target": {
+    "openai": "1.107.1",
+    "pydantic": "2.14.4"
+  },
+  "progress": {
+    "phase": "completed",
+    "remaining": []
+  },
+  "validation": {
+    "status": "passed",
+    "critical_gaps": [],
+    "checked_at": "2026-12-27T18:33:16+08:00"
+  },
+  "created_at": "2026-12-27T18:32:28+08:00",
+  "updated_at": "2026-12-27T18:33:16+08:00"
+}
