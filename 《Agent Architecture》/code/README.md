@@ -10,5 +10,6 @@
 | [CH04 Function Calling 的底层交互机制](../S02-Function%20Calling%20与工具执行/CH04-Function%20Calling%20的底层交互机制/code/README.md) | 01–02 声明与选择，03–05 调用读取、异常分流和双参数迁移。全部离线 | 无新增依赖 |
 | [CH05 工具注册、执行与结果回传](../S02-Function%20Calling%20与工具执行/CH05-工具注册、执行与结果回传/code/README.md) | 01–03 注册、校验与执行，04–05 超时与配对，06–07 结果回传与单轮流程。全部离线 | 无新增依赖 |
 | [CH06 Agent Loop 与自主决策](../S03-Agent%20循环与核心架构/CH06-Agent%20Loop%20与自主决策/code/README.md) | 01–03 循环与反馈，04–06 完成与限制，07–08 混合故障与十一种场景。全部离线 | 无新增依赖 |
+| [CH07 Agent 核心组件与架构设计](<../S03-Agent 循环与核心架构/CH07-Agent 核心组件与架构设计/code/README.md>) | 01–02 重构与状态，03–05 模型与天气，06–08 组装、停止与迁移。默认离线，03、04 可单独使用 --live | 无新增依赖 |
 
-课程环境以 [Python 版本](.python-version) 和 [公共依赖](requirements.txt) 为准。[环境自检](verify_env.py) 使用本地模拟响应。CH01 的 12 个实验默认离线，只有实验 12 显式加 `--live` 才会请求线上模型。
+课程环境以 [Python 版本](.python-version) 和 [公共依赖](requirements.txt) 为准。[环境自检](verify_env.py) 使用本地模拟响应。CH01 的 12 个实验默认离线，其中只有实验 12 显式加 `--live` 才会请求线上模型。
