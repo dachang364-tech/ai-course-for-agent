@@ -5,5 +5,10 @@
 | 章节 | 实验内容 | 额外依赖 |
 |---|---|---|
 | [CH01 从零开始调用 LLM](../S01-LLM%20调用与上下文/CH01-从零开始调用%20LLM/code/README.md) | 01–03 调用与输入，04–05 响应与费用，06–09 结果判定与流式输出，10–12 客户端封装 | 无 |
+| [CH02 多轮对话与上下文管理](../S01-LLM%20调用与上下文/CH02-多轮对话与上下文管理/code/README.md) | 01–04 消息与写回，05–07 隔离、接续与预算，08–10 诊断及多会话聊天。全部离线 | 无 |
+| [CH03 Structured Output 与结构化数据](../S01-LLM%20调用与上下文/CH03-Structured%20Output%20与结构化数据/code/README.md) | 01–03 文本、JSON 与结构，04–05 接口与响应，06–08 语义核对与综合实践。全部离线 | jsonschema 4.26.0 |
+| [CH04 Function Calling 的底层交互机制](../S02-Function%20Calling%20与工具执行/CH04-Function%20Calling%20的底层交互机制/code/README.md) | 01–02 声明与选择，03–05 调用读取、异常分流和双参数迁移。全部离线 | 无新增依赖 |
+| [CH05 工具注册、执行与结果回传](../S02-Function%20Calling%20与工具执行/CH05-工具注册、执行与结果回传/code/README.md) | 01–03 注册、校验与执行，04–05 超时与配对，06–07 结果回传与单轮流程。全部离线 | 无新增依赖 |
+| [CH06 Agent Loop 与自主决策](../S03-Agent%20循环与核心架构/CH06-Agent%20Loop%20与自主决策/code/README.md) | 01–03 循环与反馈，04–06 完成与限制，07–08 混合故障与十一种场景。全部离线 | 无新增依赖 |
 
-课程环境以 [Python 版本](.python-version) 和 [公共依赖](requirements.txt) 为准。[环境自检](verify_env.py) 使用本地模拟响应。已提供的 12 个实验默认离线，只有实验 12 显式加 `--live` 才会请求线上模型。
+课程环境以 [Python 版本](.python-version) 和 [公共依赖](requirements.txt) 为准。[环境自检](verify_env.py) 使用本地模拟响应。CH01 的 12 个实验默认离线，只有实验 12 显式加 `--live` 才会请求线上模型。

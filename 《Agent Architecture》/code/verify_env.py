@@ -38,6 +38,8 @@ def main():
         print("请按运行环境文档检查解释器，并在课程 code 目录安装 requirements.txt。")
         return 1
 
+    from jsonschema import Draft202012Validator
+    Draft202012Validator({'type': 'array'}).validate(['成都', '北京'])
     import httpx
     from openai import OpenAI
 
