@@ -1,0 +1,36 @@
+{
+  "owner": "dc-learn-teacher",
+  "task_id": "R010",
+  "research_version": 1,
+  "created_at": "2026-12-28T23:21:36+08:00",
+  "updated_at": "2026-12-28T23:22:39+08:00",
+  "schema_version": "1.0",
+  "topic": "组件替换与天气证据校验",
+  "status": "completed",
+  "parameters": {
+    "objective": "检验替换模型与天气源时控制流程可复用的条件",
+    "scope": "模型、上下文、任务状态、工具和控制器，定位与本地日期",
+    "depth": "R4",
+    "constraints": [
+      "无框架",
+      "不调用付费服务"
+    ]
+  },
+  "target": {
+    "course": "CH07",
+    "base": "8da4a43",
+    "python": "3.12"
+  },
+  "progress": {
+    "phase": "completed",
+    "remaining": []
+  },
+  "validation": {
+    "status": "passed",
+    "critical_gaps": [],
+    "checked_at": "2026-12-28T23:22:39+08:00"
+  },
+  "research_refs": {
+    "R009": 1
+  }
+}
