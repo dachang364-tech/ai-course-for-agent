@@ -1,0 +1,33 @@
+{
+  "owner": "dc-learn-teacher",
+  "task_id": "R005",
+  "research_version": 1,
+  "created_at": "2026-12-29T23:10:34+08:00",
+  "updated_at": "2026-12-29T23:11:28+08:00",
+  "schema_version": "1.0",
+  "topic": "请求预算与消息组选取",
+  "status": "completed",
+  "parameters": {
+    "objective": "实现并诊断单轮预算分配",
+    "scope": "串行天气请求、工具定义与原子消息组",
+    "depth": "R4",
+    "constraints": [
+      "离线模拟"
+    ]
+  },
+  "target": {
+    "api": "Chat Completions 教学子集 2026-12-29"
+  },
+  "research_refs": {
+    "R004": 1
+  },
+  "progress": {
+    "phase": "completed",
+    "remaining": []
+  },
+  "validation": {
+    "status": "passed",
+    "checked_at": "2026-12-29T23:11:28+08:00",
+    "critical_gaps": []
+  }
+}
